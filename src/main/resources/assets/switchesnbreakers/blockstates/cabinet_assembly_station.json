@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=south": {
+			"model": "switchesnbreakers:block/cabinet_assembly_station"
+		},
+		"facing=west": {
+			"model": "switchesnbreakers:block/cabinet_assembly_station",
+			"y": 90
+		},
+		"facing=north": {
+			"model": "switchesnbreakers:block/cabinet_assembly_station",
+			"y": 180
+		},
+		"facing=east": {
+			"model": "switchesnbreakers:block/cabinet_assembly_station",
+			"y": 270
+		}
+	}
+}
